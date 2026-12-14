@@ -1,0 +1,11 @@
+
+.venv/
+**/.venv/
+venv/
+node_modules/
+**/node_modules/
+__pycache__/
+*.pyc
+dist/
+.env
+models/lead_scoring_model.pkl

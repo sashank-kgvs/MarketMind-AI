@@ -1,0 +1,26 @@
+[
+    {
+        "segment": 1,
+        "customers": 23818,
+        "average_age": 33.15,
+        "average_campaign_contacts": 2.49,
+        "average_previous_contacts": 0.12,
+        "subscription_rate": 9.56
+    },
+    {
+        "segment": 2,
+        "customers": 15827,
+        "average_age": 50.18,
+        "average_campaign_contacts": 2.75,
+        "average_previous_contacts": 0.1,
+        "subscription_rate": 8.79
+    },
+    {
+        "segment": 3,
+        "customers": 1531,
+        "average_age": 41.88,
+        "average_campaign_contacts": 1.83,
+        "average_previous_contacts": 1.69,
+        "subscription_rate": 63.36
+    }
+]

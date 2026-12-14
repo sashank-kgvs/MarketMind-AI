@@ -1,0 +1,10 @@
+{
+    "accuracy": 0.8742,
+    "precision": 0.4441,
+    "recall": 0.4623,
+    "f1_score": 0.453,
+    "roc_auc": 0.7862,
+    "training_records": 32940,
+    "testing_records": 8236,
+    "features_used": 19
+}
